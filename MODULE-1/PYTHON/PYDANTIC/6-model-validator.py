@@ -12,7 +12,7 @@ class Patient(BaseModel):
         @model_validator(mode='after')
         def validate_emergency_contact(cls, model):
                 if model.age > 60 :
-                        raise ValueError('Emergency contact should be')
+                        raise ValueError('Emergency contact should be present')
                 return model
 
 def insert_patient_data(patient):
